@@ -1,5 +1,5 @@
 
-[[Random-QA]] | [[Design patterns]] | [[Data Structure]] | [[C# QA]] | [[Security]] | [[MVC]]
+[[Random-QA]] | [[Design Patterns]] | [[Data Structure]] | [[C# QA]] | [[Security]] | [[MVC]]
 
 
 
