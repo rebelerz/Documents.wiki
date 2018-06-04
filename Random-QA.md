@@ -36,24 +36,4 @@
 
 19. How tinyUrl Works?
 
-# Design Patterns
-
-1. SOLID Principle?
-
-2. Types of design Patterns?
-    
-    a. Creational
-    b. Structural
-    c. Behavioral
-
-3. Abstract Factory, Factory, Singleton, Prototype patterns (examples, when and where to use, How to solve real problems using this, advantages, disadvantages)
-
-4. Facade, Decorator, Proxy, Adapter, Composite, Bridge (examples, when and where to use, How to solve real problems using this, advantages, disadvantages)
-
-5. Follow and read https://sourcemaking.com/design_patterns/behavioral_patterns?
-
-6. How Dependency Injection works and what is the use and benefits/ perils?
-
-7. What is IoC?
-
-8. 
+20. Throttling ?
