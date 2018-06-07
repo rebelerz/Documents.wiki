@@ -15,4 +15,4 @@ Abstract factory pattern provides an interface for creating families of related 
 
 ## Cons
 
-1.Reduced readability due to increased abstraction.
+1. Reduced readability due to increased abstraction.
