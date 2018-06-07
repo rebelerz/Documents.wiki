@@ -10,7 +10,7 @@ Abstract factory pattern provides an interface for creating families of related 
 
 ## Pros 
 
-1. Loose coupling, which helps in changing the application design more readily. The application is separated from a family of classes.
+1. Loose coupling, which helps in changing the application design more readily.
 2. It makes the application more customizable.
 
 ## Cons
