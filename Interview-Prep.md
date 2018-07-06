@@ -1,3 +1,13 @@
+## Windows Service & API
+
+1. Interview questions on windows service and web api
+2. Deployment of the service
+3. Security interview questions for web api
+4. standard of creating microservices
+5. Role of IIS on deploying web api application
+6. How to handle the race condition when we deploy windows services on multiple server
+7. How load balancer and reverse proxy useful when web api deployed in multiple server
+
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
