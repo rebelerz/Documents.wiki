@@ -9,8 +9,9 @@
 7. How load balancer and reverse proxy useful when web api deployed in multiple server
 8. OAuth
 9. OWIN
-10. Richardson Maturity Model for REST APIs
-11. REST priciples
+10. OData
+11. Richardson Maturity Model for REST APIs
+12. REST priciples
 
 ## System Design
 
