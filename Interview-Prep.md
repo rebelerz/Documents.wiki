@@ -19,14 +19,15 @@
 2. WEB API interview questions
 3. Inheritance interview questions
 4. Event, Delegate, Interface, abstraction interview questions
+5. Dependency Injection
+6. SOLID
+7. C# interview questions
 
 Interface
 Abstract
 Inheritance
 exceptions, Idisposable, Dll hell, covariance/contravariance, string/stringbuilder, 
 static/readonly/constant, delegate/event/func, async/await, task/threading
-Intrvw Questions on MVC
-C# interview questions
 
 ## HTTPS/SSL
 
