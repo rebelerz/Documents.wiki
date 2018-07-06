@@ -7,6 +7,7 @@
 5. Role of IIS on deploying web api application
 6. How to handle the race condition when we deploy windows services on multiple server
 7. How load balancer and reverse proxy useful when web api deployed in multiple server
+8. OAuth
 
 ## System Design
 
@@ -35,6 +36,7 @@ HTTPS, Security
 IIS
 Scalling(Horizontal/Vertical)
 How unity works?
+OAuth
 
 ## Coding
 
