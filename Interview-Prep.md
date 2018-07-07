@@ -47,7 +47,7 @@ static/readonly/constant, delegate/event/func, async/await, task/threading
 
 ## Secuerity
 
-1. HTTPS Mechanisim
+1. HTTPS over SSL/TLS Mechanisim
 2. CSRF
 3. Ddos
 
