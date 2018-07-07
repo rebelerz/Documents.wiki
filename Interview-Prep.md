@@ -11,6 +11,8 @@
 9. OWIN
 10. OData
 11. Richardson Maturity Model for REST APIs
+* https://restfulapi.net/richardson-maturity-model/
+* https://martinfowler.com/articles/richardsonMaturityModel.html
 12. REST priciples
 * https://restfulapi.net/rest-architectural-constraints/
 * https://en.wikipedia.org/wiki/Representational_state_transfer
