@@ -22,6 +22,8 @@
 ## C#
 
 1. MVC interview questions
+  * https://www.c-sharpcorner.com/UploadFile/8ef97c/most-asked-Asp-Net-mvc-interview-questions-and-answers/
+  * https://www.codeproject.com/Articles/556995/ASP-NET-MVC-interview-questions-with-answers
 2. WEB API interview questions
 3. Inheritance interview questions
 4. Event, Delegate, Interface, abstraction interview questions
