@@ -12,6 +12,8 @@
 10. OData
 11. Richardson Maturity Model for REST APIs
 12. REST priciples
+* https://restfulapi.net/rest-architectural-constraints/
+* https://en.wikipedia.org/wiki/Representational_state_transfer
 13. Threading interview questions
 14. How LDAP authentication works
 
