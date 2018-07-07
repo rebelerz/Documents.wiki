@@ -18,6 +18,7 @@
 * https://en.wikipedia.org/wiki/Representational_state_transfer
 13. Threading interview questions
 14. How LDAP authentication works
+* https://www.quora.com/What-is-LDAP-and-how-does-LDAP-authentication-work
 
 ## System Design
 
