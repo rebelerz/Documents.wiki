@@ -45,13 +45,11 @@ Inheritance
 exceptions, Idisposable, Dll hell, covariance/contravariance, string/stringbuilder, 
 static/readonly/constant, delegate/event/func, async/await, task/threading
 
-## HTTPS/SSL
+## Secuerity
 
-HTTPS, Security
-IIS
-Scalling(Horizontal/Vertical)
-How unity works?
-OAuth
+1. HTTPS Mechanisim
+2. CSRF
+3. Ddos
 
 ## Coding
 
