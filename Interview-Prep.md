@@ -17,6 +17,8 @@
 * https://restfulapi.net/rest-architectural-constraints/
 * https://en.wikipedia.org/wiki/Representational_state_transfer
 13. Threading interview questions
+* http://dotnetpattern.com/multi-threading-interview-questions
+* https://www.wisdomjobs.com/e-university/c-developer-multi-threading-interview-questions.html
 14. How LDAP authentication works
 * https://www.quora.com/What-is-LDAP-and-how-does-LDAP-authentication-work
 15. IIS interview questions
