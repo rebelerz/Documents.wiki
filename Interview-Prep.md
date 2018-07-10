@@ -8,6 +8,7 @@
 6. How to handle the race condition when we deploy windows services on multiple server
 7. How load balancer and reverse proxy useful when web api deployed in multiple server
 8. OAuth
+* https://stormpath.com/blog/what-the-heck-is-oauth
 9. OWIN
 10. OData
 11. Richardson Maturity Model for REST APIs
@@ -42,9 +43,21 @@
 3. Inheritance interview questions
 4. Event, Delegate, Interface, abstraction interview questions
 5. Dependency Injection
+* https://www.intertech.com/Blog/the-dependency-inversion-principle-with-c-examples/
 6. SOLID
+* https://medium.com/mindorks/solid-principles-explained-with-examples-79d1ce114ace
+* https://hackernoon.com/solid-principles-simple-and-easy-explanation-f57d86c47a7f
+* S- https://dev.to/theodesp/understanding-solid-principles-single-responsibility
+* O - http://joelabrahamsson.com/a-simple-example-of-the-openclosed-principle/
+*     https://www.oodesign.com/open-close-principle.html
+* L - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
+* I - https://codeburst.io/understanding-solid-principles-interface-segregation-principle-b2d57026cf6c
+* D-  https://www.intertech.com/Blog/the-dependency-inversion-principle-with-c-examples/
+*     https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab
+
 7. C# interview questions
 8. Access Specifier roles
+9.
 
 Interface
 Abstract
