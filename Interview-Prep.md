@@ -24,7 +24,12 @@
 * https://www.quora.com/What-is-LDAP-and-how-does-LDAP-authentication-work
 15. IIS interview questions
 * http://www.dotnetfunda.com/interviews/cat/122/iis
-
+16. Diff between readonly, const, static readonly
+* https://www.c-sharpcorner.com/UploadFile/c210df/difference-between-const-readonly-and-static-readonly-in-C-Sharp/
+17. Diff between the dynamic, object, var
+* https://visualstudiomagazine.com/Articles/2011/02/01/Understanding-the-Dynamic-Keyword-in-C4.aspx
+18. Diff between ref, out
+* https://stackoverflow.com/questions/135234/difference-between-ref-and-out-parameters-in-net
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
