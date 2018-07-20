@@ -33,8 +33,10 @@
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
-2. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
-3. Design Whatsapp, Dropbox, facebook, tinyurl etc
+2. https://www.educative.io/collection/page/5668639101419520/5649050225344512/5668600916475904
+3. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
+4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
+5. Design Whatsapp, Dropbox, facebook, tinyurl etc
 
 ## C#
 
