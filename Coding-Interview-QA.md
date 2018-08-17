@@ -9,3 +9,4 @@ e.g => Tes =e
        sco =c
 
 * Find median number/character of a 10GB file contains integer
+* Create customized Linked List(Add, Remove, FindLast, Length, RemoveFirst, Find)
