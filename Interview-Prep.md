@@ -30,6 +30,8 @@
 * https://visualstudiomagazine.com/Articles/2011/02/01/Understanding-the-Dynamic-Keyword-in-C4.aspx
 18. Diff between ref, out
 * https://stackoverflow.com/questions/135234/difference-between-ref-and-out-parameters-in-net
+19. CAP Theorem
+* http://ksat.me/a-plain-english-introduction-to-cap-theorem/
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
@@ -67,8 +69,6 @@
 
 7. C# interview questions
 8. Access Specifier roles
-9. CAP Theorem
-* http://ksat.me/a-plain-english-introduction-to-cap-theorem/
 
 Interface
 Abstract
