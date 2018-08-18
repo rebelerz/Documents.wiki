@@ -32,6 +32,7 @@
 * https://stackoverflow.com/questions/135234/difference-between-ref-and-out-parameters-in-net
 19. CAP Theorem
 * http://ksat.me/a-plain-english-introduction-to-cap-theorem/
+* https://medium.com/@ravindraprasad/cap-theorem-simplified-28499a67eab4
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
