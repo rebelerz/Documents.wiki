@@ -67,7 +67,8 @@
 
 7. C# interview questions
 8. Access Specifier roles
-9.
+9. CAP Theorem
+* http://ksat.me/a-plain-english-introduction-to-cap-theorem/
 
 Interface
 Abstract
