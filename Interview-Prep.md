@@ -33,6 +33,8 @@
 19. CAP Theorem
 * http://ksat.me/a-plain-english-introduction-to-cap-theorem/
 * https://medium.com/@ravindraprasad/cap-theorem-simplified-28499a67eab4
+20. Difference Between Forward and Reverse Proxy
+21. Difference between load balancer and reverse Proxy
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
