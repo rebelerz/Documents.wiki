@@ -38,6 +38,9 @@
 * https://www.linuxbabe.com/it-knowledge/differences-between-forward-proxy-and-reverse-proxy
 21. Difference between load balancer and reverse Proxy
 * https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
+22. Different NoSql Database difference
+23. How Couchbase works?
+
 ## System Design
 
 1. https://github.com/donnemartin/system-design-primer
