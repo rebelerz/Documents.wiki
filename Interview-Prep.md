@@ -36,6 +36,7 @@
 20. Difference Between Forward and Reverse Proxy
 * https://stackoverflow.com/questions/224664/difference-between-proxy-server-and-reverse-proxy-server
 * https://www.linuxbabe.com/it-knowledge/differences-between-forward-proxy-and-reverse-proxy
+* https://www.jscape.com/blog/bid/87783/Forward-Proxy-vs-Reverse-Proxy
 21. Difference between load balancer and reverse Proxy
 * https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
 22. Different NoSql Database difference
