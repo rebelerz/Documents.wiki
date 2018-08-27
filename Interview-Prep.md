@@ -41,6 +41,7 @@
 * https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
 22. Different NoSql Database difference
 23. How Couchbase works?
+24. Salt & Pepper in cryptography
 
 ## System Design
 
