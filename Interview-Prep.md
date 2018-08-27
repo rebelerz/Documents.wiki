@@ -42,6 +42,7 @@
 22. Different NoSql Database difference
 23. How Couchbase works?
 24. Salt & Pepper in cryptography
+* https://gooroo.io/GoorooTHINK/Article/13023/The-difference-between-encryption-hashing-and-salting/2085#.W4MKSc4zbIU
 
 ## System Design
 
