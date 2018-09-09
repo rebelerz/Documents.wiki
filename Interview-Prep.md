@@ -57,6 +57,10 @@
 5. https://github.com/shashank88/system_design
 6. Design Whatsapp, Dropbox, facebook, tinyurl etc
 
+## REST API
+
+* https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design#define-operations-in-terms-of-http-methods
+
 ## C#
 
 1. MVC interview questions
