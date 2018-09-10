@@ -60,7 +60,7 @@
 ## REST API
 
 * https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design#define-operations-in-terms-of-http-methods
-*https://restfulapi.net/
+* https://restfulapi.net/
 
 ## C#
 
