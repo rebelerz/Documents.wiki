@@ -55,7 +55,7 @@
 3. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
 4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 5. https://github.com/shashank88/system_design
-6. Design Whatsapp, Dropbox, facebook, tinyurl etc
+6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix etc
 
 ## REST API
 
@@ -97,12 +97,15 @@ Inheritance
 exceptions, Idisposable, Dll hell, covariance/contravariance, string/stringbuilder, 
 static/readonly/constant, delegate/event/func, async/await, task/threading
 
-## Secuerity
+## Security
 
 1. HTTPS over SSL/TLS Mechanisim
 2. CSRF
 3. Ddos
 4. Man in Middle Attack
+
+## Design patterns
+Singleton, Factory, Abstract Factory, Facacde
 
 ## Coding
 
