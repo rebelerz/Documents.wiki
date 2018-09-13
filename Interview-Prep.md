@@ -45,6 +45,7 @@
 * https://www.youtube.com/watch?v=YENbujWUdtA
 * https://www.youtube.com/watch?v=uBIJBmc9FWA
 24. Salt & Pepper in cryptography
+* https://simplicable.com/new/salt-vs-pepper
 * https://gooroo.io/GoorooTHINK/Article/13023/The-difference-between-encryption-hashing-and-salting/2085#.W4MKSc4zbIU
 * https://security.stackexchange.com/questions/3272/password-hashing-add-salt-pepper-or-is-salt-enough
 
