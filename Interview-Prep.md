@@ -56,7 +56,7 @@
 3. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
 4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 5. https://github.com/shashank88/system_design
-6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix etc
+6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix,Tweeter etc
 
 ## REST API
 
