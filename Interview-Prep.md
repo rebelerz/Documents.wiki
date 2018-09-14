@@ -99,6 +99,9 @@ Inheritance
 exceptions, Idisposable, Dll hell, covariance/contravariance, string/stringbuilder, 
 static/readonly/constant, delegate/event/func, async/await, task/threading
 
+##Scalling
+* https://www.slideshare.net/AmazonWebServices/arc301-scaling-up-to-your-first-10-million-users
+
 ## Security
 
 1. HTTPS over SSL/TLS Mechanisim
