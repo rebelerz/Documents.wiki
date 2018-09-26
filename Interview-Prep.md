@@ -40,6 +40,7 @@
 21. Difference between load balancer and reverse Proxy
 * https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
 22. Different NoSql Database difference
+* https://www.infoworld.com/article/3268871/database/how-to-choose-the-right-type-of-database-for-your-enterprise.html
 23. How Couchbase works?
 * https://dzone.com/articles/couchbase-architecture-deep
 * https://www.youtube.com/watch?v=YENbujWUdtA
