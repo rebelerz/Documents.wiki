@@ -78,7 +78,7 @@
 3. Inheritance interview questions
 4. Event, Delegate, Interface, abstraction interview questions
 5. Dependency Injection
-* https://www.intertech.com/Blog/the-dependency-inversion-principle-with-c-examples/
+* https://www.codementor.io/mrfojo/c-with-dependency-injection-k2qfxbb8q
 6. SOLID
 * https://medium.com/mindorks/solid-principles-explained-with-examples-79d1ce114ace
 * https://hackernoon.com/solid-principles-simple-and-easy-explanation-f57d86c47a7f
