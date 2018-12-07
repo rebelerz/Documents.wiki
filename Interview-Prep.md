@@ -57,7 +57,8 @@
 3. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
 4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 5. https://github.com/shashank88/system_design
-6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow etc
+6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
+   Gmail, Youtube, Flipkart, Siggy etc
 7. Design Logging framework, Dependency Container, IDE(IntelliSense) etc
 
 
