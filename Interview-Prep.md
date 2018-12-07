@@ -59,7 +59,7 @@
 5. https://github.com/shashank88/system_design
 6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
    Gmail, Youtube, Flipkart, Siggy, Search Engine etc
-7. Design Logging framework, Dependency Container, IDE(IntelliSense) etc
+7. Design Logging framework, Dependency Container, IDE(IntelliSense), OCR(Optical Image Recogniser) etc
 
 
 ## REST API
