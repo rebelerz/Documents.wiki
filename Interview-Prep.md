@@ -51,6 +51,12 @@
 * https://security.stackexchange.com/questions/3272/password-hashing-add-salt-pepper-or-is-salt-enough
 25. Usefulness of Hashing
 * https://searchsqlserver.techtarget.com/definition/hashing
+26. Consistent Hashing
+27. RPC, WEB SOCKET, HTTP PUSH
+28. TCP/UDP
+29. SWIM/GOSSIP Protocol
+30. JSON Based API Query
+31. HDFS File Management
 
 ## System Design
 
