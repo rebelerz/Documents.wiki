@@ -49,6 +49,8 @@
 * https://simplicable.com/new/salt-vs-pepper
 * https://gooroo.io/GoorooTHINK/Article/13023/The-difference-between-encryption-hashing-and-salting/2085#.W4MKSc4zbIU
 * https://security.stackexchange.com/questions/3272/password-hashing-add-salt-pepper-or-is-salt-enough
+25. Usefulness of Hashing
+* https://searchsqlserver.techtarget.com/definition/hashing
 
 ## System Design
 
