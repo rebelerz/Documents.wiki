@@ -57,6 +57,8 @@
 29. SWIM/GOSSIP Protocol
 30. JSON Based API Query
 31. HDFS File Management
+32. RPC vs REST
+* https://blog.jscrambler.com/rpc-style-vs-rest-web-apis/
 
 ## System Design
 
