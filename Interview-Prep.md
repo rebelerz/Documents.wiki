@@ -56,6 +56,7 @@
 28. TCP/UDP
 29. SWIM/GOSSIP Protocol
 * https://www.brianstorti.com/swim/
+* https://en.wikipedia.org/wiki/Gossip_protocol
 30. JSON Based API Query
 31. HDFS File Management
 32. RPC vs REST
