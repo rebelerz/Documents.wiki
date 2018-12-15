@@ -45,7 +45,8 @@
 * https://dzone.com/articles/couchbase-architecture-deep
 * https://www.youtube.com/watch?v=YENbujWUdtA
 * https://www.youtube.com/watch?v=uBIJBmc9FWA
-23(a) . how Cassandra Works
+ * 23a. how Cassandra Works
+* https://www.tutorialspoint.com/cassandra/cassandra_architecture.htm
 24. Salt & Pepper in cryptography
 * https://simplicable.com/new/salt-vs-pepper
 * https://gooroo.io/GoorooTHINK/Article/13023/The-difference-between-encryption-hashing-and-salting/2085#.W4MKSc4zbIU
