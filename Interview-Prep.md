@@ -61,6 +61,7 @@
 * https://en.wikipedia.org/wiki/Gossip_protocol
 30. JSON Based API Query
 31. HDFS File Management
+* https://www.tutorialspoint.com/hadoop/hadoop_hdfs_overview.htm
 32. RPC vs REST
 * https://blog.jscrambler.com/rpc-style-vs-rest-web-apis/
 33. Hystrix, Varnish cache, Apache Storm, Apache Spark, Graphana, Kibana, Elastic Serach, Zookeeper
