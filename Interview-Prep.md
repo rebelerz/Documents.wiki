@@ -54,6 +54,7 @@
 25. Usefulness of Hashing
 * https://searchsqlserver.techtarget.com/definition/hashing
 26. Consistent Hashing
+* https://www.paperplanes.de/2011/12/9/the-magic-of-consistent-hashing.html
 27. RPC, WEB SOCKET, HTTP PUSH
 28. TCP/UDP
 29. SWIM/GOSSIP Protocol
