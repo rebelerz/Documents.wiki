@@ -34,6 +34,6 @@ So creating unnecessary object will just occupy space in RAM
        all access go through a single point.
 
 ## Examples
- 
+ * https://www.geeksforgeeks.org/java-singleton-design-pattern-practices-examples/
 
 ## Links
