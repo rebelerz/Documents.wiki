@@ -76,9 +76,10 @@
 4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 5. https://github.com/shashank88/system_design
 6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
-   Gmail, Youtube, Flipkart, Siggy, Search Engine etc
+   Gmail, Youtube, Flipkart, Swiggy, Search Engine etc
 7. Design Logging framework, Dependency Container, IDE(IntelliSense), OCR(Optical Image Recogniser) etc
 
+* Youtube Videos From https://www.youtube.com/channel/UCn1XnDWhsLS5URXTi5wtFTA
 
 ## REST API
 
@@ -132,6 +133,7 @@ static/readonly/constant, delegate/event/func, async/await, task/threading
 4. Man in Middle Attack
 
 ## Design patterns
+* Mike Abyss(Youtube Channel) https://www.youtube.com/channel/UCvaaYdsdMw_PXUsgTHzyFNQ
 Singleton, Factory, Abstract Factory, Facacde
 
 ## Coding
