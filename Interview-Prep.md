@@ -133,8 +133,8 @@ static/readonly/constant, delegate/event/func, async/await, task/threading
 4. Man in Middle Attack
 
 ## Design patterns
-* Mike Abyss(Youtube Channel) https://www.youtube.com/channel/UCvaaYdsdMw_PXUsgTHzyFNQ
-Singleton, Factory, Abstract Factory, Facacde
+* Mike Abyss(Youtube Channel) From https://www.youtube.com/channel/UCvaaYdsdMw_PXUsgTHzyFNQ
+* Singleton, Factory, Abstract Factory, Facacde
 
 ## Coding
 
