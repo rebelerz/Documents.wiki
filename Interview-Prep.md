@@ -136,6 +136,14 @@ static/readonly/constant, delegate/event/func, async/await, task/threading
 * Mike Abyss(Youtube Channel) From https://www.youtube.com/channel/UCvaaYdsdMw_PXUsgTHzyFNQ
 * Singleton, Factory, Abstract Factory, Facacde
 
+## Check List
+
+* Object Oriented Designs like Parking Lot, Library Management System, Chess Board, Logging Framework, Elevator etc
+* Common Design Patterns (Mike Abyss)
+* Donne Martin Wiki
+* Interview-Prep Personal Wiki Page
+* Youtube tech dummies channel all videos
+
 ## Coding
 
 1.https://www.geeksforgeeks.org/must-do-coding-questions-for-companies-like-amazon-microsoft-adobe/
