@@ -67,7 +67,8 @@
 * https://blog.jscrambler.com/rpc-style-vs-rest-web-apis/
 33. Hystrix, Varnish cache, Apache Storm, Apache Spark, Graphana, Kibana, Elastic Serach, Zookeeper
 
-34. Kafka
+34. Apache Kafka
+* https://www.youtube.com/watch?v=udnX21__SuU
 * http://cloudurable.com/blog/what-is-kafka/index.html
 * https://dzone.com/articles/kafka-architecture
 * https://medium.com/@durgaswaroop/a-practical-introduction-to-kafka-storage-internals-d5b544f6925f
