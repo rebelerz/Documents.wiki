@@ -17,6 +17,7 @@
 12. REST priciples
 * https://restfulapi.net/rest-architectural-constraints/
 * https://en.wikipedia.org/wiki/Representational_state_transfer
+* https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md
 13. Threading interview questions
 * http://dotnetpattern.com/multi-threading-interview-questions
 * https://www.wisdomjobs.com/e-university/c-developer-multi-threading-interview-questions.html
