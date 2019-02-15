@@ -74,6 +74,9 @@
 * https://dzone.com/articles/kafka-architecture
 * https://medium.com/@durgaswaroop/a-practical-introduction-to-kafka-storage-internals-d5b544f6925f
 
+35. Redis
+36. Cassandra
+
 
 ## System Design
 
