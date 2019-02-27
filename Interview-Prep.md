@@ -46,8 +46,6 @@
 * https://dzone.com/articles/couchbase-architecture-deep
 * https://www.youtube.com/watch?v=YENbujWUdtA
 * https://www.youtube.com/watch?v=uBIJBmc9FWA
- * 23a. how Cassandra Works
-* https://www.tutorialspoint.com/cassandra/cassandra_architecture.htm
 24. Salt & Pepper in cryptography
 * https://simplicable.com/new/salt-vs-pepper
 * https://gooroo.io/GoorooTHINK/Article/13023/The-difference-between-encryption-hashing-and-salting/2085#.W4MKSc4zbIU
@@ -76,6 +74,7 @@
 
 35. Redis
 36. Cassandra
+* https://www.tutorialspoint.com/cassandra/cassandra_architecture.htm
 37. RDBMS Basics
 38. HTTP VS HTTPS (How SSL certificate works)
 
