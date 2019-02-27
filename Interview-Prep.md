@@ -77,6 +77,7 @@
 35. Redis
 36. Cassandra
 37. RDBMS Basics
+38. HTTP VS HTTPS (How SSL certificate works)
 
 
 ## System Design
