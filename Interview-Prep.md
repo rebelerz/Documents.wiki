@@ -76,6 +76,7 @@
 
 35. Redis
 36. Cassandra
+37. RDBMS Basics
 
 
 ## System Design
