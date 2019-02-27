@@ -120,6 +120,7 @@
 *     https://www.oodesign.com/open-close-principle.html
 * L - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
 *     https://stackify.com/solid-design-liskov-substitution-principle/
+*     https://www.youtube.com/watch?v=i0qmhk41QVM
 * I - https://codeburst.io/understanding-solid-principles-interface-segregation-principle-b2d57026cf6c
 * D-  https://www.intertech.com/Blog/the-dependency-inversion-principle-with-c-examples/
 *     https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab
