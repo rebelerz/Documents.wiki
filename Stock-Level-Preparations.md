@@ -56,3 +56,5 @@
 34. What is the use @ComponentScan
 35. Why separete class for response object, when there are no logic involved
 36. How Spring IOC container works and scope of the class (@scope in spring)
+37. Why ThreadLocal and how it works
+38. How apiegee, nginx works in level api,design
