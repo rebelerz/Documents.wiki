@@ -1,3 +1,24 @@
+1. Tech stack
+
+    1. Why did you use spring, java, couchbase as your tech stack
+    2. Why did you choose java over .net 
+    3. Why spring framework? why not any other framework?
+
+3. Java
+
+4. Spring
+ 
+2. Stock level
+    1. What is stock level api? what is the use of this? Why it's an api? Why are you not in cloud ?
+    2. Why the folder structre is like this?
+    3. Why do you have separete project for functional test instead of annotating test as functional inside the source project
+    4. 
+
+
+1. Component Level Diagram
+2. Business case
+3. Potential customer
+
 1. Why AOP for logging
 2. Git branching
 2. git process(Review, PR etc)
