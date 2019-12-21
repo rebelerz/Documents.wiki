@@ -58,3 +58,6 @@
 36. How Spring IOC container works and scope of the class (@scope in spring)
 37. Why ThreadLocal and how it works
 38. How apiegee, nginx works in level api,design
+39. List down all types of design patterns used in your code and why have used those
+40. Where have you used java 8 features in your code
+41. Spring boot interview questions
