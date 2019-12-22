@@ -24,9 +24,42 @@
 2. git process(Review, PR etc)
 3. deployment process(CICD)
 4. How java filters work, why have you these 3 filters
-5. How HttpServletRequest/HttpServletResponse works, Request-Response lifecycle including tomcat architecture
+5. How HttpServletRequest/HttpServletResponse works, Request-Response lifecycle including tomcat architecture, Servlet, URL Routing ?
+
+
+In Spring MVC applications, the RequestDispatcher (Front Controller Below) servlet is responsible for routing incoming HTTP requests to handler methods of controllers.
+
+During application startup, Spring will identify all Beans by way of XML Config, Java Config, or Component Scanning and store them in the ApplicationContext.
+Spring Boot autoconfigures many Beans for you, including RequestMappingHandlerMapping.
+When this Bean is initialized it scans the ApplicationContext for any Beans annotated with @Controller.
+Then it iterates over each Controller bean and looks for methods annotated with @RequestMapping. Finally it persists these mapping/handler pairs in the MappingRegistry
+The DispatcherServlet is the central HTTP request handler for your application and it will search the ApplicationContext for any Beans that implement the HandlerMapping interface, which the RequestMappingHandlerMapping Bean does (by way of inheritance).
+Then it iterates over these beans asking them to resolve the corresponding handler for this request. The RequestMappingHandlerMapping bean will resolve the handler by searching its MappingRegistry.
+When a match is found, the handler method is eventually invoked.
+
+https://dzone.com/articles/spring-framework-restcontroller-vs-controller
+https://stackoverflow.com/questions/45329692/how-requestmapping-internally-works-in-spring-boot
+
 6. Use of @RestController, @RequestMapping, @Service, @Component, @Repository, @Configuration
+
+ @Component -> generic stereotype for any Spring-managed component
+ @Repository -> stereotype for persistence layer                    
+ @Service  -> stereotype for service layer                        
+ @Controller -> stereotype for presentation layer (spring-mvc) 
+
+This annotations are more properly suited for processing by tools or associating with aspects. 
+For example, these stereotype annotations make ideal targets for pointcuts.
+https://javapapers.com/spring/spring-component-service-repository-controller-difference/
+
+@Configuration Indicates that a class declares one or more @Bean methods and may be processed by the Spring container to generate bean definitions and service requests for those beans at runtime
+@Component Indicates that an annotated class is a "component". Such classes are considered as candidates for auto-detection when using annotation-based configuration and classpath scanning.
+@Configuration is meta-annotated with @Component, therefore @Configuration classes are candidates for component scanning
+
 7. Why did you use @Builder and how it works
+
+@Setter will change the state of object, but @Builder will not. When you want to build different immutable objects using same object building process
+https://howtodoinjava.com/design-patterns/creational/builder-pattern-in-java/
+
 8. How Identity token works(OAuth Standarad)
 9. Spring Depenedency injection works
 10. How Set, Map, List works in java and their use case in your application
@@ -38,8 +71,25 @@
 16. use of application cache in authentication and authorization
 17. Why do you check for RunTimeException instead of exception
 18. Why are you doing constructor injection(benfit of doing and why not field injection)
+
+Constructor injection has advantages in that you can make the wired in fields final but you can't do that in property injection
+because the variable needs to be initialized for that.
+
+No need to mention @Autowire for constructor injects which makes it container/framework agnostic
+Constructor injection helps to write bug free code. If you wire dependencies through constructor, you can easily mock the dependecies and
+inject to constructor. You can't miss any dependecies while injecting as it will give compaliation error. But there is chance you might miss
+mocking and injecting a Depenedency in property injection, it will lead to error at runtime.
+
+Wiring properties can be better if you have many fields as it avoids having very many arguments in your constructor. But this a code smell, you can't have
+too many parameters in a constructor.
+
 19. Why are you using OncePerRequestFilter ? benifit of it
 20. use of final in field? e.g private final AuthenticationService authenticationService;
+
+Final is a keyword or reserved word in Java and can be applied to member variables, methods, class and local variables in Java. Once you make a reference final you are not allowed to change that reference and compiler will verify this and raise a compilation error if you try to re-initialized final variables in Java.
+
+Read more: https://javarevisited.blogspot.com/2011/12/final-variable-method-class-java.html#ixzz68qhYBYjA
+
 21. why are you using httpServletRequest.getDispatcherType().equals(DispatcherType.ASYNC); Use of RequestCorrelationFilter
 22. Use of ExceptionFilter in stocl level api
 23. What is AntPathMatcher
@@ -47,13 +97,26 @@
 25. Where Have you defined the errorCode details in wiki
 26. Why have you created @Loggable, and how annotations works in java
 27. Do you need FilterConfig class ?
+
+https://www.techiedelight.com/how-to-define-custom-filters-spring-boot-application/
+adding UrlPattern doesn't work with @WebFilter. Annotating web filter can initialize filter in a order given by @Order annotation
+but @WebFilter is not a spring annotation, so we have to add @ServletComponetScan to register it, which can be added along with @SpringBootApplication in main class
+
 28. How swagger works internally
 29. Why there are no @Setter in pojos
 30. Why don't you have common domain objects in a domain library
 31. Why did you opt for bulkget and how it works, how it works internally as well
 32. Why StockLevelService interface is a genric interface, how it will help when you will add new endpoint
 33. What happens when you annotate an application as @SpringBootApplication
+
+Spring Boot @SpringBootApplication annotation is used to mark a configuration class that declares one or more @Bean methods and also triggers auto-configuration and component scanning. It’s same as declaring a class with @Configuration, @EnableAutoConfiguration and @ComponentScan annotations.
+https://www.journaldev.com/21556/springbootapplication-springapplication
+
 34. What is the use @ComponentScan
+
+To put it in plain terms, @ComponentScan scans all the class files specified under the base package i.e. search for the files under this package for any annoted java files with @Component, @Repository, @Service and @Controller and if it finds any of them it will register it into the bean factory.
+It was a pain to write everything in an XML file, where you have to specify what each class was, if it was a Service or a Controller, so Annotation came into the picture to avoid this...Internally it does the same thing like as if you had written a xml file which mentioned what was what
+
 35. Why separete class for response object, when there are no logic involved
 36. How Spring IOC container works and scope of the class (@scope in spring)
 37. Why ThreadLocal and how it works
@@ -61,3 +124,18 @@
 39. List down all types of design patterns used in your code and why have used those
 40. Where have you used java 8 features in your code
 41. Spring boot interview questions
+42. What is @Bean
+
+Spring @Bean Annotation is applied on a method to specify that it returns a bean to be managed by Spring context. Spring Bean annotation is usually declared in Configuration classes methods. In this case, bean methods may reference other @Bean methods in the same class by calling them directly.
+https://www.journaldev.com/21577/spring-bean-annotation
+
+43. Servlet Execution Steps ?
+
+The clients send the request to the web server.
+The web server receives the request.
+The web server passes the request to the corresponding servlet.
+The servlet processes the request and generates the response in the form of output.
+The servlet sends the response back to the web server.
+The web server sends the response back to the client and the client browser displays it on the screen.
+
+https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-sessions-shared-variables-and-multithreadi
