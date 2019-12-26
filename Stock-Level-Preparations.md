@@ -147,3 +147,5 @@ The servlet sends the response back to the web server.
 The web server sends the response back to the client and the client browser displays it on the screen.
 
 https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-sessions-shared-variables-and-multithreadi
+44. Use of @NoArgsConstructor(access = AccessLevel.PRIVATE) ?
+http://www.javapractices.com/topic/TopicAction.do?Id=40
