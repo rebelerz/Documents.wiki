@@ -151,3 +151,5 @@ https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-s
 44. Use of @NoArgsConstructor(access = AccessLevel.PRIVATE) ?
 
 http://www.javapractices.com/topic/TopicAction.do?Id=40
+
+45. When to use Stream and ParellalStream in java 8 ?
