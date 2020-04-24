@@ -153,3 +153,9 @@ https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-s
 http://www.javapractices.com/topic/TopicAction.do?Id=40
 
 45. When to use Stream and ParellalStream in java 8 ?
+46. What is the use of @EnableCouchbaseRepositories?
+47. Can you migrate your application to cloud? any plan for that?
+48. Why did you choose log4j2 over spring default logback?
+49. Why constructor injection is not consistent across, some place has @RequiredArgsConstructor and some has constructor?
+50. How @RequiredArgsConstructor works?
+51.
