@@ -158,4 +158,7 @@ http://www.javapractices.com/topic/TopicAction.do?Id=40
 48. Why did you choose log4j2 over spring default logback?
 49. Why constructor injection is not consistent across, some place has @RequiredArgsConstructor and some has constructor?
 50. How @RequiredArgsConstructor works?
-51.
+51. How load balancing, apigee, reverse proxy, https implemented in level API(Complete Infra)
+52. Monitoring and Alerting for your API
+53. How do you ensure availability in your API?
+54. Complete load profiles and response time of availability API?
