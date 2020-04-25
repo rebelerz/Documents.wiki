@@ -162,3 +162,6 @@ http://www.javapractices.com/topic/TopicAction.do?Id=40
 52. Monitoring and Alerting for your API
 53. How do you ensure availability in your API?
 54. Complete load profiles and response time of availability API?
+55. Is your Spring boot API multithreaded?
+https://stackoverflow.com/questions/55528383/does-rest-apis-defined-in-spring-boot-handles-multi-threading-automatically
+https://www.e4developer.com/2018/03/30/introduction-to-concurrency-in-spring-boot/
