@@ -167,3 +167,5 @@ https://stackoverflow.com/questions/55528383/does-rest-apis-defined-in-spring-bo
 https://www.e4developer.com/2018/03/30/introduction-to-concurrency-in-spring-boot/
 56. Why did you choose Junit 5 over Junit 4? What are the benefits ?
 57. How spring auto load properties work(ConfigurationProperties)? why do you need both @ConfigurationProperties and @Configuration, @Getter, @Setter for this?
+58. Why did you use @Getter, @Setter instead of @Builder for stock level response object?
+Spring uses jackson to serialise response object in spring boot application. In case of @Builder constructor scope is private, jackson needs constructor to be public to do serialisation.
