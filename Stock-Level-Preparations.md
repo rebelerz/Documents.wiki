@@ -165,3 +165,5 @@ http://www.javapractices.com/topic/TopicAction.do?Id=40
 55. Is your Spring boot API multithreaded?
 https://stackoverflow.com/questions/55528383/does-rest-apis-defined-in-spring-boot-handles-multi-threading-automatically
 https://www.e4developer.com/2018/03/30/introduction-to-concurrency-in-spring-boot/
+56. Why did you choose Junit 5 over Junit 4? What are the benefits ?
+57. How spring auto load properties work(ConfigurationProperties)? why do you need both @ConfigurationProperties and @Configuration, @Getter, @Setter for this?
