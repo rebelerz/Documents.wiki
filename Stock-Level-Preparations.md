@@ -169,3 +169,9 @@ https://www.e4developer.com/2018/03/30/introduction-to-concurrency-in-spring-boo
 57. How spring auto load properties work(ConfigurationProperties)? why do you need both @ConfigurationProperties and @Configuration, @Getter, @Setter for this?
 58. Why did you use @Getter, @Setter instead of @Builder for stock level response object?
 Spring uses jackson to serialise response object in spring boot application. In case of @Builder constructor scope is private, jackson needs constructor to be public to do serialisation.
+
+59. Have you used SOLID pattern in your code and where? Read more about SOLID
+60. Read Donne Martin
+61. Provide the load volume of your application?
+62. What you will do on sudden increase in load? How will you scale up/down your application
+63. 
