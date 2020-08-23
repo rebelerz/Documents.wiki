@@ -175,3 +175,5 @@ Spring uses jackson to serialise response object in spring boot application. In 
 61. Provide the load volume of your application?
 62. What you will do on sudden increase in load? How will you scale up/down your application
 63. Have you define the SLA for level API?
+
+https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
