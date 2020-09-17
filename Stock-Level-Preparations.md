@@ -178,3 +178,4 @@ Spring uses jackson to serialise response object in spring boot application. In 
 64. Why utils class members are static
 
 https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
+https://www.moesif.com/blog/technical/api-design/REST-API-Design-Best-Practices-for-Sub-and-Nested-Resources/
