@@ -175,7 +175,18 @@ Spring uses jackson to serialise response object in spring boot application. In 
 61. Provide the load volume of your application?
 62. What you will do on sudden increase in load? How will you scale up/down your application
 63. Have you define the SLA for level API?
-64. Why utils class members are static
+64. Why utils class members are static final ?
+65. Why built v5, v3/v4 was solving purpose?
+
+We have removed some attributes which were solely associated with CR System(Sub Location), as we are moving towards becoming stock master we don't need to 
+support these attributes. Even some attributes were not related to stock level(displayQuantity). And some attributes were irrelevant for stock level representation. 
+Some attributes were initially provided to support future capability in v3 and v4 but were never useful for consumers. These attributes are 
+_link, _metadata which were created initially to provide HATEOAS capability. So if you will look into stock level API, it's only responsibility is to provide stock level representation. The point of Hypermedia control is that they tell us what to do next. May be one use case we need to consider to include availability URI as Hypermedia control in stock level API, but that might be true in. future use case not now.
+
+We have changed Stock Level Request structure to be more readable. Now the request URL improve readability and in turn developer experience.
+In stock service we don't have any resource identifier for stock level. Stock level is always about a location and product. So we build a composite key from location and product which represents stock level resource. So with this new URL structure consumer can have understanding about the hierarchal relationship between product and location. So from this URL consumer can have clear understanding I want stock level for these products which are present in this location.
+
+In legacy versions there were no relationship defined
 
 https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 https://www.moesif.com/blog/technical/api-design/REST-API-Design-Best-Practices-for-Sub-and-Nested-Resources/
