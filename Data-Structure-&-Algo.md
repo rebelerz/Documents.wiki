@@ -10,3 +10,7 @@
 
 * https://www.mathsisfun.com/data/index.html
 * Algebra, Number, Data, Measure
+
+#### Links to Look out for
+
+* https://javarevisited.blogspot.com/2018/02/10-courses-to-prepare-for-programming-job-interviews.html#axzz6mEfdhucn
