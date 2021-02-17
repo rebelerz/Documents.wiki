@@ -22,3 +22,7 @@
 1. Snake & Ladder Game
 2. Chess Design
 3. Poker Game Design
+
+### System Design Aspects
+
+* Infra( DR, Scaling)
