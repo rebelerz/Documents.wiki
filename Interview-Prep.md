@@ -79,17 +79,6 @@
 38. HTTP VS HTTPS (How SSL certificate works)
 
 
-## System Design
-
-1. https://github.com/donnemartin/system-design-primer
-2. https://www.educative.io/collection/page/5668639101419520/5649050225344512/5668600916475904
-3. http://blog.gainlo.co/index.php/category/system-design-interview-questions/
-4. https://engineering.videoblocks.com/web-architecture-101-a3224e126947
-5. https://github.com/shashank88/system_design
-6. Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
-   Gmail, Youtube, Flipkart, Swiggy, Search Engine etc
-7. Design Logging framework, Dependency Container, IDE(IntelliSense), OCR(Optical Image Recogniser) etc
-
 * Youtube Videos From https://www.youtube.com/channel/UCn1XnDWhsLS5URXTi5wtFTA
 
 ## REST API
