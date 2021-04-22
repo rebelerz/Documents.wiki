@@ -17,11 +17,16 @@
 17. BookMyShow
 18. Google Search
 19. Amazon/Flipkart- Overview
+20. Recomemndation System
 
+
+### Object Oriented Design
 
 1. Snake & Ladder Game
 2. Chess Design
 3. Poker Game Design
+4. Garbage Collector
+5. Dependency Injection
 
 ### System Design Aspects
 
