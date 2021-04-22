@@ -31,3 +31,15 @@
 ### System Design Aspects
 
 * Infra( DR, Scaling)
+
+## System Design References
+
+*  https://github.com/donnemartin/system-design-primer
+*  https://www.educative.io/collection/page/5668639101419520/5649050225344512/5668600916475904
+*  http://blog.gainlo.co/index.php/category/system-design-interview-questions/
+*  https://engineering.videoblocks.com/web-architecture-101-a3224e126947
+*  https://github.com/shashank88/system_design
+*  https://www.freecodecamp.org/news/systems-design-for-interviews/
+*  Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
+   Gmail, Youtube, Flipkart, Swiggy, Search Engine etc
+*  Design Logging framework, Dependency Container, IDE(IntelliSense), OCR(Optical Image Recogniser) etc
