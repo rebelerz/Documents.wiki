@@ -40,6 +40,7 @@
 *  https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 *  https://github.com/shashank88/system_design
 *  https://www.freecodecamp.org/news/systems-design-for-interviews/
+*  https://medium.com/javarevisited/25-software-design-interview-questions-to-crack-any-programming-and-technical-interviews-4b8237942db0
 *  Design Whatsapp, Dropbox, facebook, tinyurl, NetFlix, Tweeter, Uber, Cricinfo, BookMyShow, Banking App,
    Gmail, Youtube, Flipkart, Swiggy, Search Engine etc
 *  Design Logging framework, Dependency Container, IDE(IntelliSense), OCR(Optical Image Recogniser) etc
