@@ -18,6 +18,9 @@
 18. Google Search
 19. Amazon/Flipkart- Overview
 20. Recomemndation System
+21. API Rate Limiter (Github)
+22. Search TypeAhead
+23. Web Crawler
 
 
 ### Object Oriented Design
